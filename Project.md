@@ -197,19 +197,17 @@ flask-api/
   CHANGELOG.md
   package.json
   Dockerfile
-  ...
 iac/
   Vagrantfile
   playbooks/
-k8s/
-istio/
-image/
+images/
+labs/
+mongo-init-scripts/
 .gitignore
+.env
 .whitesource
 README.md
-avocado-api.yaml
-avocado-api-readme.md
-manifest.svg
-renovate.json
+docker-compose.yml
+requirements.txt
 ...
 ```
