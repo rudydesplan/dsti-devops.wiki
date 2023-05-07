@@ -79,7 +79,7 @@ Look at the [readme.md](https://github.com/rudydesplan/dsti-devops/blob/main/iac
 
 Branch : `compose_on_k8s`
 
-`docker-compose.yml`: file for the Avocado API running on Kubernetes, using MongoDB as its database.
+[docker-compose.yml](https://github.com/rudydesplan/dsti-devops/blob/deploy/compose_on_k8s/docker-compose.yml): file for the Avocado API running on Kubernetes, using MongoDB as its database.
 
 Look at the [docker-compose_readme.md](https://github.com/rudydesplan/dsti-devops/blob/deploy/compose_on_k8s/docker-compose_readme.md) in the Iac/flask-api directory for more information.
 
@@ -93,7 +93,7 @@ On this branch we convert the Docker Compose to Kubernetes resources to deploy t
 
 Branch : `main`
 
-`avocado-api.yaml` Kubernetes Manifest YAML file :
+[avocado-api.yaml](https://github.com/rudydesplan/dsti-devops/blob/main/k8s/avocado-api.yaml) Kubernetes Manifest YAML file :
   - deployments
   - services
   - namespaces
