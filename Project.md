@@ -61,7 +61,11 @@ We also setup a VM Machine on Azure Cloud
 
 Look at the `readme.md` in the Iac/playbooks directory
 
-# Put Photos 3
+![](https://github.com/rudydesplan/dsti-devops/blob/main/images/3a.jpg)
+
+![](https://github.com/rudydesplan/dsti-devops/blob/main/images/3b.jpg)
+
+![](https://github.com/rudydesplan/dsti-devops/blob/main/images/3c.jpg)
 
 ### 4. Build Docker image of your application
 
