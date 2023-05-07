@@ -19,7 +19,7 @@ We Create a a Flask web application exposing REST API that uses a custom Python 
 
 Prepared data are also stored in MongoDB Database on the cloud.
 
-Look at the readme.md file in the flask-api directory for more information about the configuration and use
+Look at the [readme.md](https://github.com/rudydesplan/dsti-devops/blob/main/flask-api/README.md) file in the flask-api directory for more information about the configuration and use
 
 **Are proposed:**
 
@@ -47,7 +47,7 @@ NB : EACH WORKFLOW HAS A README.MD AND GRAPH FILE.
 
 1. Configure with Vagrant: 1 VM running on any Linux distribution 
 
-Look at the `readme.md` in the Iac Directory for instructions
+Look at the [readme.md](https://github.com/rudydesplan/dsti-devops/blob/main/iac/readme.md) in the Iac Directory for instructions
 
 We also setup a VM Machine on Azure Cloud
 
@@ -59,7 +59,7 @@ We also setup a VM Machine on Azure Cloud
   - your application
   - health check of your application
 
-Look at the `readme.md` in the Iac/playbooks directory
+Look at the [readme.md](https://github.com/rudydesplan/dsti-devops/blob/main/iac/playbooks/readme.md) in the Iac/playbooks directory
 
 ![](https://github.com/rudydesplan/dsti-devops/blob/main/images/3a.jpg)
 
@@ -81,9 +81,9 @@ Branch : `compose_on_k8s`
 
 `docker-compose.yml`: file for the Avocado API running on Kubernetes, using MongoDB as its database.
 
-Look at the `docker-compose_readme.md` in the Iac/flask-api directory for more information.
+Look at the [docker-compose_readme.md](https://github.com/rudydesplan/dsti-devops/blob/deploy/compose_on_k8s/docker-compose_readme.md) in the Iac/flask-api directory for more information.
 
-Graph of the docker-compose file : `docker-compose.svg`
+Graph of the docker-compose file : [docker-compose.svg](https://github.com/rudydesplan/dsti-devops/blob/main/images/docker-compose.svg)
 
 On this branch we convert the Docker Compose to Kubernetes resources to deploy the application on a Azure Kubernetes Service.
 
@@ -98,9 +98,9 @@ Branch : `main`
   - services
   - namespaces
 
-Look at the `avocado-api_readme.md` for more information about the manifest file.
+Look at the [avocado-api_readme.md](https://github.com/rudydesplan/dsti-devops/blob/main/avocado-api_readme.md) for more information about the manifest file.
 
-Graphes of the manifest file present in the root directory. 
+Graphes of the manifest file present in the image directory. 
 
 On this branch we use a Kubernetes Manifest YAML file to deploy the application on a Azure Kubernetes Service with Prometeus , Grafana and the possibility to also install Istio - by uncommenting lines .
 
