@@ -184,7 +184,7 @@ It was done in the deployment phase of the workflow
 ![](https://github.com/rudydesplan/dsti-devops/blob/main/images/8o.jpg)
 ![](https://github.com/rudydesplan/dsti-devops/blob/main/images/8p.jpg)
 
-## Nexus Pypi Proxy  Reposiroty
+### Nexus Pypi Proxy  Reposiroty ( BONUS TASK )
 The proxy repository for PyPI packages provides a cache of files available on the index making access to components from the Python Package Index more reliable. 
 
 We set up a Nexus PyPI proxy repository to access a remote package index . 
