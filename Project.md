@@ -83,7 +83,7 @@ Branch : `compose_on_k8s`
 
 Look at the [docker-compose_readme.md](https://github.com/rudydesplan/dsti-devops/blob/deploy/compose_on_k8s/docker-compose_readme.md) in the Iac/flask-api directory for more information.
 
-Graph of the docker-compose file : [docker-compose.svg](https://github.com/rudydesplan/dsti-devops/blob/main/images/docker-compose.svg)
+Graph of the docker-compose file : [docker-compose.svg](https://github.com/rudydesplan/dsti-devops/blob/deploy/compose_on_k8s/docker-compose.svg)
 
 On this branch we convert the Docker Compose to Kubernetes resources to deploy the application on a Azure Kubernetes Service.
 
@@ -98,9 +98,9 @@ Branch : `main`
   - services
   - namespaces
 
-Look at the [avocado-api_readme.md](https://github.com/rudydesplan/dsti-devops/blob/main/avocado-api_readme.md) for more information about the manifest file.
+Look at the [AVOCADO-API_MANIFEST.md](https://github.com/rudydesplan/dsti-devops/blob/main/k8s/AVOCADO-API_MANIFEST.md) for more information about the manifest file.
 
-Graphes of the manifest file present in the image directory. 
+Graphes of the manifest file present in the k8s directory. 
 
 On this branch we use a Kubernetes Manifest YAML file to deploy the application on a Azure Kubernetes Service with Prometeus , Grafana and the possibility to also install Istio - by uncommenting lines .
 
@@ -201,12 +201,15 @@ iac/
   Vagrantfile
   playbooks/
 images/
+k8s/
 labs/
 mongo-init-scripts/
 .gitignore
 .env
 .whitesource
 README.md
+DOCKER-COMPOSE_README.md
+docker-compose.svg
 docker-compose.yml
 requirements.txt
 ...
