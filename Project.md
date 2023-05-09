@@ -184,6 +184,17 @@ It was done in the deployment phase of the workflow
 ![](https://github.com/rudydesplan/dsti-devops/blob/main/images/8o.jpg)
 ![](https://github.com/rudydesplan/dsti-devops/blob/main/images/8p.jpg)
 
+## Nexus Pypi Proxy  Reposiroty
+The proxy repository for PyPI packages provides a cache of files available on the index making access to components from the Python Package Index more reliable. 
+
+We set up a Nexus PyPI proxy repository to access a remote package index . 
+For that we decided to importe Nexus3 docker image and run Nexus 3 on a Container Instance Linked to a Volume Storage on Azure.
+
+![](https://github.com/rudydesplan/dsti-devops/blob/main/images/9a.jpg)
+![](https://github.com/rudydesplan/dsti-devops/blob/main/images/9b.jpg)
+![](https://github.com/rudydesplan/dsti-devops/blob/main/images/9c.jpg)
+![](https://github.com/rudydesplan/dsti-devops/blob/main/images/9d.jpg)
+
 ## Structure
 
 Here is an example structure of oour project repository:
